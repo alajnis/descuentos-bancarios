@@ -496,26 +496,6 @@
     },
     {
       "banco": "BBVA",
-      "comercio": "K4os",
-      "porcentaje": 0,
-      "tope_reintegro": null,
-      "dias_vigencia": [
-        "lunes",
-        "martes",
-        "miércoles",
-        "jueves",
-        "viernes",
-        "sábado",
-        "domingo"
-      ],
-      "metodo_pago": "Tarjetas de crédito BBVA",
-      "fecha_inicio": "2026-09-28",
-      "fecha_fin": "2026-12-15",
-      "link_detalle": "https://www.bbva.com.ar/beneficios/beneficio?id=88016",
-      "id_original": "88016"
-    },
-    {
-      "banco": "BBVA",
       "comercio": "Pedro Capó",
       "porcentaje": 0,
       "tope_reintegro": null,
@@ -9370,6 +9350,26 @@
     },
     {
       "banco": "SANTANDER",
+      "comercio": "Hey Jules",
+      "porcentaje": 0,
+      "tope_reintegro": null,
+      "dias_vigencia": [
+        "lunes",
+        "martes",
+        "miércoles",
+        "jueves",
+        "viernes",
+        "sábado",
+        "domingo"
+      ],
+      "metodo_pago": "Tarjeta de Crédito",
+      "fecha_inicio": "2026-12-16",
+      "fecha_fin": "2027-06-14",
+      "link_detalle": "https://www.santander.com.ar/personas/beneficios?brand=",
+      "id_original": 3827
+    },
+    {
+      "banco": "SANTANDER",
       "comercio": "Hierro Bodegón",
       "porcentaje": 0,
       "tope_reintegro": null,
@@ -13290,6 +13290,26 @@
     },
     {
       "banco": "SANTANDER",
+      "comercio": "Mija",
+      "porcentaje": 0,
+      "tope_reintegro": null,
+      "dias_vigencia": [
+        "lunes",
+        "martes",
+        "miércoles",
+        "jueves",
+        "viernes",
+        "sábado",
+        "domingo"
+      ],
+      "metodo_pago": "Tarjeta de Crédito",
+      "fecha_inicio": "2026-12-16",
+      "fecha_fin": "2027-06-14",
+      "link_detalle": "https://www.santander.com.ar/personas/beneficios?brand=",
+      "id_original": 1062
+    },
+    {
+      "banco": "SANTANDER",
       "comercio": "Milagro Roperia",
       "porcentaje": 0,
       "tope_reintegro": null,
@@ -14327,6 +14347,26 @@
       "fecha_fin": "2027-06-14",
       "link_detalle": "https://www.santander.com.ar/personas/beneficios?brand=None",
       "id_original": 3170
+    },
+    {
+      "banco": "SANTANDER",
+      "comercio": "Oeste Outlet",
+      "porcentaje": 0,
+      "tope_reintegro": null,
+      "dias_vigencia": [
+        "lunes",
+        "martes",
+        "miércoles",
+        "jueves",
+        "viernes",
+        "sábado",
+        "domingo"
+      ],
+      "metodo_pago": "Tarjeta de Crédito",
+      "fecha_inicio": "2026-12-16",
+      "fecha_fin": "2027-06-14",
+      "link_detalle": "https://www.santander.com.ar/personas/beneficios?brand=",
+      "id_original": 4212
     },
     {
       "banco": "SANTANDER",
@@ -16450,6 +16490,26 @@
     },
     {
       "banco": "SANTANDER",
+      "comercio": "Puma",
+      "porcentaje": 0,
+      "tope_reintegro": null,
+      "dias_vigencia": [
+        "lunes",
+        "martes",
+        "miércoles",
+        "jueves",
+        "viernes",
+        "sábado",
+        "domingo"
+      ],
+      "metodo_pago": "Tarjeta de Crédito",
+      "fecha_inicio": "2026-12-16",
+      "fecha_fin": "2027-06-14",
+      "link_detalle": "https://www.santander.com.ar/personas/beneficios?brand=",
+      "id_original": 427
+    },
+    {
+      "banco": "SANTANDER",
       "comercio": "Punta Nevada",
       "porcentaje": 0,
       "tope_reintegro": null,
@@ -17750,6 +17810,26 @@
     },
     {
       "banco": "SANTANDER",
+      "comercio": "Shopgallery",
+      "porcentaje": 0,
+      "tope_reintegro": null,
+      "dias_vigencia": [
+        "lunes",
+        "martes",
+        "miércoles",
+        "jueves",
+        "viernes",
+        "sábado",
+        "domingo"
+      ],
+      "metodo_pago": "Tarjeta de Crédito",
+      "fecha_inicio": "2026-12-16",
+      "fecha_fin": "2027-06-14",
+      "link_detalle": "https://www.santander.com.ar/personas/beneficios?brand=",
+      "id_original": 464
+    },
+    {
+      "banco": "SANTANDER",
       "comercio": "Silenzio",
       "porcentaje": 0,
       "tope_reintegro": null,
@@ -18687,6 +18767,26 @@
       "fecha_fin": "2027-06-14",
       "link_detalle": "https://www.santander.com.ar/personas/beneficios?brand=",
       "id_original": 671
+    },
+    {
+      "banco": "SANTANDER",
+      "comercio": "Ted Bodin (ex-Etam)",
+      "porcentaje": 0,
+      "tope_reintegro": null,
+      "dias_vigencia": [
+        "lunes",
+        "martes",
+        "miércoles",
+        "jueves",
+        "viernes",
+        "sábado",
+        "domingo"
+      ],
+      "metodo_pago": "Tarjeta de Crédito",
+      "fecha_inicio": "2026-12-16",
+      "fecha_fin": "2027-06-14",
+      "link_detalle": "https://www.santander.com.ar/personas/beneficios?brand=",
+      "id_original": 173
     },
     {
       "banco": "SANTANDER",
@@ -20229,12 +20329,12 @@
       "id_original": 2621
     }
   ],
-  "total": 1012,
+  "total": 1017,
   "por_banco": {
-    "BBVA": 32,
-    "SANTANDER": 980
+    "BBVA": 31,
+    "SANTANDER": 986
   },
-  "ultima_sincronizacion": "2026-12-16T01:56:47.688138Z",
+  "ultima_sincronizacion": "2026-12-16T16:44:27.572888Z",
   "fuentes": [
     "BBVA API Interna",
     "Santander BFF API"
